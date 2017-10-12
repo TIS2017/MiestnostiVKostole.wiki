@@ -7,6 +7,7 @@
 
 ### Cieľ stretnutia: 
 * Rozdelenie úloh a určenie ďalšieho priebehu práce
+___
 
 ### Priebeh stretnutia:
 1.	Na druhom stretnutí sme sa oboznámili so systémom odovzdávania a jednotlivými funkciami githubu. Cvičiaci nám vytvoril repozitár na náš projekt
