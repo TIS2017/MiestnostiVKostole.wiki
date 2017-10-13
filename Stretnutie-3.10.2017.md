@@ -1,4 +1,4 @@
-# Zápisnica z prvého stretnutia zo zadávateľom
+# Zápisnica z prvého stretnutia so zadávateľom
 **Dátum: 3.10.2017**
 
 ### Účastníci:
