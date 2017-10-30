@@ -6,3 +6,4 @@
 * [Stretnutie-13.10.2017](https://github.com/TIS2017/MiestnostiVKostole/wiki/Stretnutie-13.10.2017)
 * [Stretnutie-16.10.2017](https://github.com/TIS2017/MiestnostiVKostole/wiki/Stretnutie-16.10.2017)
 * [Stretnutie-26.10.2017](https://github.com/TIS2017/MiestnostiVKostole/wiki/Stretnutie-26.10.2017)
+* [Stretnutie-20.10.2017](https://github.com/TIS2017/MiestnostiVKostole/wiki/Stretnutie-20.10.2017)
