@@ -1,6 +1,6 @@
 # Stretnutie 10.11.2017
 
-Pritomni: vsetci okrem Kristiny
+Pritomni: vsetci
 
 Co riesime:
 
